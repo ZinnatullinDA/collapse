@@ -1,3 +1,3 @@
-Поповер
+collapse
 
-![CI](https://github.com/ZinnatullinDA/Popover/actions/workflows/web.yml/badge.svg)
+![CI](https://github.com/ZinnatullinDA/collapse/actions/workflows/web.yml/badge.svg)
